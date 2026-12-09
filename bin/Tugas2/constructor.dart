@@ -8,6 +8,10 @@ class Person {
     name = paramName;
     address = paramAddress;
   }
+
+  void sayHello(String paramName) {
+    print('Hello $paramName, My Name is $name');
+  }
 }
 
 void main() {
@@ -16,4 +20,7 @@ void main() {
   print(person.name);
   print(person.address);
   print(person.country);
+
+  person.name = 'Mochamad Abu Rizal';
+  person.sayHello('Abu');
 }

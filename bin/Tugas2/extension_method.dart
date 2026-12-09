@@ -5,7 +5,7 @@ class Person {
   final String country = 'Indonesia';
 }
 
-extension SayGoodByeOnPerson on Person {
+extension GoodByeOnPerson on Person {
   void sayGoodBye(String paramName) {
     print('Good Bye $paramName, from $name');
   }
